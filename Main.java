@@ -1,4 +1,4 @@
-package week3.Perulangan;
+package week3.Looping;
 
 public class Main {
     public static void main(String[] args) {

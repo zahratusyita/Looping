@@ -1,4 +1,4 @@
-package week3.Perulangan;
+package week3.Looping;
 
 public class Perulangan {
     public void forLoop() {
